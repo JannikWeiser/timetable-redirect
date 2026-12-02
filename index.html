@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Timetable</title>
+<script>
+  // timetable.comptools.cloud → App; Pfad (Event-Link), Parameter (?gruppe=…) und Anker bleiben erhalten
+  location.replace('https://event-timetable.klettern.workers.dev' + location.pathname + location.search + location.hash);
+</script>
+<style>body{font:16px/1.5 system-ui,sans-serif;margin:3rem auto;max-width:30rem;padding:0 1rem;color:#1f2933}a{color:#0f766e}</style>
+</head>
+<body>
+<p>Weiter zum Ablaufplan … / Redirecting …</p>
+<p><a id="go" href="https://event-timetable.klettern.workers.dev/">Timetable öffnen / Open Timetable</a></p>
+<script>document.getElementById('go').href = 'https://event-timetable.klettern.workers.dev' + location.pathname + location.search + location.hash;</script>
+</body>
+</html>
